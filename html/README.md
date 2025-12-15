@@ -17,3 +17,8 @@ HTML+CSS 图表是使用纯网页技术构建的自定义可视化方案。提�
 - **文件**: [layered_architecture.md](./layered_architecture.md)
 - **特点**: 多层级结构，左中右三栏布局
 - **适用场景**: 系统架构展示、技术栈展示、产品体系架构
+
+### 2. 可视化大屏 (Dashboard Screen)
+- **文件**: [dashboard_screen.md](./dashboard_screen.md)
+- **特点**: 深色科技风格，三栏布局，实时数据展示
+- **适用场景**: 数据监控中心、指挥大屏、展厅展示、运营看板
